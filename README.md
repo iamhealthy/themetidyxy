@@ -66,3 +66,15 @@ p0 |>
 ```
 
 <img src="man/figures/README-example-4.png" alt="" width="100%" />
+
+## Acknowledgement
+
+The following comment by John Pickering (on 2026-12-14) inspired me to
+prepare this tiny package.
+
+> Last millennium we used graph paper and it was easy to see what the
+> y-value of a point was. This seems to have been lost with computer
+> graphics. I suggest always show guide lines for the y-values for
+> graphs like these.
+
+<https://bsky.app/profile/kiwiskinz.bsky.social/post/3n4l22725tc2e>
