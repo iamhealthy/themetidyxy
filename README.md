@@ -69,8 +69,9 @@ p0 |>
 
 ## Acknowledgement
 
-The following comment by John Pickering (on 2026-12-14) inspired me to
-prepare this tiny package.
+The following comment by [John
+Pickering](https://bsky.app/profile/kiwiskinz.bsky.social) (on
+2026-12-14) inspired me to prepare this tiny package.
 
 > Last millennium we used graph paper and it was easy to see what the
 > y-value of a point was. This seems to have been lost with computer
