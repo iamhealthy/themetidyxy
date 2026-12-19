@@ -31,20 +31,38 @@ library(tidyplots)
 #> In publications, please cite: https://doi.org/10.1002/imt2.70018
 library(themetidyxy)
 
-p1 <- study |> 
+p0 <- study |> 
   tidyplot(x = treatment, y = score, color = treatment) |> 
   add_data_points_beeswarm(white_border = TRUE) |> 
-  add_title(title = "p1: theme_tidyplot (default)")
+  add_title(title = "theme_tidyplot (default)")
+p0
+```
 
-p2 <- p1 |> 
-  adjust_title(title = "p2: grid lines of x axis") |> 
+<img src="man/figures/README-example-1.png" alt="" width="100%" />
+
+``` r
+
+p0 |> 
+  adjust_title(title = "grid lines of x axis") |> 
   theme_tidyplot_x()
+```
 
-p3 <- p1 |> 
-  adjust_title(title = "p3: grid lines of y axis") |> 
+<img src="man/figures/README-example-2.png" alt="" width="100%" />
+
+``` r
+
+p0 |> 
+  adjust_title(title = "grid lines of y axis") |> 
   theme_tidyplot_y()
+```
 
-p4 <- p1 |> 
-  adjust_title(title = "p4: grid lines of x and y axises") |> 
+<img src="man/figures/README-example-3.png" alt="" width="100%" />
+
+``` r
+
+p0 |> 
+  adjust_title(title = "grid lines of x and y axises") |> 
   theme_tidyplot_xy()
 ```
+
+<img src="man/figures/README-example-4.png" alt="" width="100%" />

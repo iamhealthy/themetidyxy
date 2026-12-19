@@ -9,9 +9,14 @@
 #' @examples
 #' library(tidyplots)
 #'
-#' study |>
+#' p0 <- study |>
 #'   tidyplot(x = treatment, y = score, color = treatment) |>
-#'   add_data_points_beeswarm() |>
+#'   add_data_points_beeswarm() |> 
+#'   add_title(title = "theme_tidyplot (default)")
+#' p0
+#' 
+#' p0 |> 
+#'   adjust_title(title = "grid lines of x axis") |> 
 #'   theme_tidyplot_x()
 theme_tidyplot_x <- function(plot, color = "#dddddd") {
   plot |>
@@ -34,9 +39,14 @@ theme_tidyplot_x <- function(plot, color = "#dddddd") {
 #' @examples
 #' library(tidyplots)
 #'
-#' study |>
+#' p0 <- study |>
 #'   tidyplot(x = treatment, y = score, color = treatment) |>
 #'   add_data_points_beeswarm() |>
+#'   add_title(title = "theme_tidyplot (default)")
+#' p0
+#' 
+#' p0 |> 
+#'   adjust_title(title = "grid lines of y axis") |> 
 #'   theme_tidyplot_y()
 theme_tidyplot_y <- function(plot, color = "#dddddd") {
   plot |>
@@ -58,10 +68,15 @@ theme_tidyplot_y <- function(plot, color = "#dddddd") {
 #' @export
 #' @examples
 #' library(tidyplots)
-#'
-#' study |>
+#' 
+#' p0 <- study |>
 #'   tidyplot(x = treatment, y = score, color = treatment) |>
 #'   add_data_points_beeswarm() |>
+#'   add_title(title = "theme_tidyplot (default)")
+#' p0
+#' 
+#' p0 |> 
+#'   adjust_title(title = "grid lines of x and y axises") |> 
 #'   theme_tidyplot_xy()
 theme_tidyplot_xy <- function(plot, color = "#dddddd") {
   plot |>

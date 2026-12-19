@@ -20,8 +20,13 @@ Add grid lines of X and Y axises for \code{tidyplots::theme_tidyplot()}, which i
 \examples{
 library(tidyplots)
 
-study |>
+p0 <- study |>
   tidyplot(x = treatment, y = score, color = treatment) |>
   add_data_points_beeswarm() |>
+  add_title(title = "theme_tidyplot (default)")
+p0
+
+p0 |> 
+  adjust_title(title = "grid lines of x and y axises") |> 
   theme_tidyplot_xy()
 }
