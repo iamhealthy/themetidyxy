@@ -1,0 +1,50 @@
+
+<!-- README.md is generated from README.Rmd. Please edit that file -->
+
+# themetidyxy
+
+<!-- badges: start -->
+
+[![R-CMD-check](https://github.com/iamhealthy/themetidyxy/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/iamhealthy/themetidyxy/actions/workflows/R-CMD-check.yaml)
+[![Lifecycle:
+experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
+<!-- badges: end -->
+
+The goal of `themetidyxy` is to add X and/or Y axis(es) grid lines to
+the default function `tidyplots::theme_tidyplot()`.
+
+## Installation
+
+You can install the development version of themetidyxy from
+[GitHub](https://github.com/) with:
+
+``` r
+# install.packages("pak")
+pak::pak("iamhealthy/themetidyxy")
+```
+
+## Example
+
+``` r
+library(tidyplots)
+#> tidyplots 0.4.0.9000
+#> In publications, please cite: https://doi.org/10.1002/imt2.70018
+library(themetidyxy)
+
+p1 <- study |> 
+  tidyplot(x = treatment, y = score, color = treatment) |> 
+  add_data_points_beeswarm(white_border = TRUE) |> 
+  add_title(title = "p1: theme_tidyplot (default)")
+
+p2 <- p1 |> 
+  adjust_title(title = "p2: grid lines of x axis") |> 
+  theme_tidyplot_x()
+
+p3 <- p1 |> 
+  adjust_title(title = "p3: grid lines of y axis") |> 
+  theme_tidyplot_y()
+
+p4 <- p1 |> 
+  adjust_title(title = "p4: grid lines of x and y axises") |> 
+  theme_tidyplot_xy()
+```

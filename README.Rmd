@@ -16,39 +16,41 @@ knitr::opts_chunk$set(
 # themetidyxy
 
 <!-- badges: start -->
+[![R-CMD-check](https://github.com/iamhealthy/themetidyxy/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/iamhealthy/themetidyxy/actions/workflows/R-CMD-check.yaml)
+[![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 <!-- badges: end -->
 
-The goal of themetidyxy is to ...
+The goal of `themetidyxy` is to add X and/or Y axis(es) grid lines to the default function `tidyplots::theme_tidyplot()`.
 
 ## Installation
 
-You can install the development version of themetidyxy like so:
+You can install the development version of themetidyxy from [GitHub](https://github.com/) with:
 
 ``` r
-# FILL THIS IN! HOW CAN PEOPLE INSTALL YOUR DEV PACKAGE?
+# install.packages("pak")
+pak::pak("iamhealthy/themetidyxy")
 ```
 
 ## Example
 
-This is a basic example which shows you how to solve a common problem:
-
 ```{r example}
+library(tidyplots)
 library(themetidyxy)
-## basic example code
+
+p1 <- study |> 
+  tidyplot(x = treatment, y = score, color = treatment) |> 
+  add_data_points_beeswarm(white_border = TRUE) |> 
+  add_title(title = "p1: theme_tidyplot (default)")
+
+p2 <- p1 |> 
+  adjust_title(title = "p2: grid lines of x axis") |> 
+  theme_tidyplot_x()
+
+p3 <- p1 |> 
+  adjust_title(title = "p3: grid lines of y axis") |> 
+  theme_tidyplot_y()
+
+p4 <- p1 |> 
+  adjust_title(title = "p4: grid lines of x and y axises") |> 
+  theme_tidyplot_xy()
 ```
-
-What is special about using `README.Rmd` instead of just `README.md`? You can include R chunks like so:
-
-```{r cars}
-summary(cars)
-```
-
-You'll still need to render `README.Rmd` regularly, to keep `README.md` up-to-date. `devtools::build_readme()` is handy for this.
-
-You can also embed plots, for example:
-
-```{r pressure, echo = FALSE}
-plot(pressure)
-```
-
-In that case, don't forget to commit and push the resulting figure files, so they display on GitHub and CRAN.

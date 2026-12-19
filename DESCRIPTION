@@ -1,9 +1,9 @@
 Package: themetidyxy
-Title: What the Package Does (One Line, Title Case)
+Title: Add X and/or Y axis(es) grid lines to the default function tidyplots::theme_tidyplot()
 Version: 0.0.0.9000
 Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
+    person("Kang", "Wu", , "wu__kang@126.com", role = c("aut", "cre"))
+Description: John Pickering commented on 2026-12-14: Last millennium we used graph paper and it was easy to see what the y-value of a point was. This seems to have been lost with computer graphics. I suggest always show guide lines for the y-values for graphs like these. https://bsky.app/profile/kiwiskinz.bsky.social/post/3n4l22725tc2e. So I prepare this tiny package (not robust). I am aware the functions tidyplots::theme_ggplot2(), tidyplots::theme_minimal_x(), tidyplots::theme_minimal_y(), and tidyplots::theme_minimal_xy() can add reference lines.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
