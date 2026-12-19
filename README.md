@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# themetidyxy
+# themetidyxy <a href="https://iamhealthy.github.io/qprat/"><img src="man/figures/logo.svg" align="right" height="139" alt="tidyplots website" /></a>
 
 <!-- badges: start -->
 
