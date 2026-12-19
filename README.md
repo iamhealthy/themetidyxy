@@ -38,7 +38,7 @@ p0 <- study |>
 p0
 ```
 
-<img src="man/figures/README-example-1.png" alt="" width="100%" />
+<img src="man/figures/README-example-1.png" alt="" width="100%" style="display: block; margin: auto;" />
 
 ``` r
 
@@ -47,7 +47,7 @@ p0 |>
   theme_tidyplot_x()
 ```
 
-<img src="man/figures/README-example-2.png" alt="" width="100%" />
+<img src="man/figures/README-example-2.png" alt="" width="100%" style="display: block; margin: auto;" />
 
 ``` r
 
@@ -56,7 +56,7 @@ p0 |>
   theme_tidyplot_y()
 ```
 
-<img src="man/figures/README-example-3.png" alt="" width="100%" />
+<img src="man/figures/README-example-3.png" alt="" width="100%" style="display: block; margin: auto;" />
 
 ``` r
 
@@ -65,7 +65,7 @@ p0 |>
   theme_tidyplot_xy()
 ```
 
-<img src="man/figures/README-example-4.png" alt="" width="100%" />
+<img src="man/figures/README-example-4.png" alt="" width="100%" style="display: block; margin: auto;" />
 
 ## Acknowledgement
 

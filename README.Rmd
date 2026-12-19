@@ -8,6 +8,10 @@ output: github_document
 knitr::opts_chunk$set(
   collapse = TRUE,
   comment = "#>",
+  fig.align = "center",
+  dpi = 300,
+  fig.width = 5,
+  fig.height = 2.5,
   fig.path = "man/figures/README-",
   out.width = "100%"
 )

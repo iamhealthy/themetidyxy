@@ -52,7 +52,7 @@ theme_tidyplot_y <- function(plot, color = "#dddddd") {
   plot |>
     tidyplots::adjust_theme_details(
       panel.grid.major.y = ggplot2::element_line(
-        color = "#dddddd",
+        color = color,
         linewidth = 0.15
       )
     )
@@ -82,7 +82,7 @@ theme_tidyplot_xy <- function(plot, color = "#dddddd") {
   plot |>
     tidyplots::adjust_theme_details(
       panel.grid.major = ggplot2::element_line(
-        color = "#dddddd",
+        color = color,
         linewidth = 0.15
       )
     )
