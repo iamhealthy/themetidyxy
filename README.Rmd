@@ -17,7 +17,7 @@ knitr::opts_chunk$set(
 )
 ```
 
-# themetidyxy <a href="https://iamhealthy.github.io/qprat/"><img src="man/figures/logo.svg" align="right" height="139" alt="tidyplots website" /></a>
+# themetidyxy <a href="https://iamhealthy.github.io/themetidyxy/"><img src="man/figures/logo.svg" align="right" height="139" alt="themetidyxy website" /></a>
 
 <!-- badges: start -->
 [![R-CMD-check](https://github.com/iamhealthy/themetidyxy/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/iamhealthy/themetidyxy/actions/workflows/R-CMD-check.yaml)
